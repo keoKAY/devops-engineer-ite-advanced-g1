@@ -13,4 +13,5 @@ helm upgrade nginx-release nginx-chart --install # reactjs
 # rollback -> move to version 1 
 helm history nginx-release 
 helm rollback nginx-release 1 
+helm uninstall nginx-release # to uninstall your release 
 ```
