@@ -1,0 +1,13 @@
+# Filename: my-nginx-pod.yaml
+apiVersion: v1 
+kind: Pod 
+metadata: 
+  name: my-nginx-pod
+  labels: 
+    app: my-nginx
+spec: 
+  containers: 
+    - name: nginx-cont 
+      image: nginx:latest 
+      ports: 
+        - containerPort: 80 
