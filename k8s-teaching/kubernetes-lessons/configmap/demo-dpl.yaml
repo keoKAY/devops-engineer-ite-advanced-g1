@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: demo-dpl
+spec:
+  selector:
+    matchLabels:
+      app: demo-app
+  template:
+    metadata:
+      labels:
+        app: demo-app
+    spec:
+      imagePullSecrets: 
+        - name: dockerhub-secret
+      containers:
+      - name: demo-app
+        image: lyvanna544/reactjs-special-g13:v1.0.1 # private image
+        ports:
+        - containerPort: 80
